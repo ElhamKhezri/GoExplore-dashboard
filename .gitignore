@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Optional: falls du GoExplore-2.xlsx nicht mit auf GitHub hochladen möchtest:
+# GoExplore-2.xlsx
